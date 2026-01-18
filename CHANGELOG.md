@@ -1,3 +1,25 @@
+## [2.0.3](https://github.com/ionic-team/capacitor-file-transfer/compare/v2.0.2...v2.0.3) (2026-01-14)
+
+
+### Bug Fixes
+
+* **android:** Upload with params ([#51](https://github.com/ionic-team/capacitor-file-transfer/issues/51)) ([035e71c](https://github.com/ionic-team/capacitor-file-transfer/commit/035e71cf1abec9a06d4fe03d478299b233400080))
+
+## [2.0.2](https://github.com/ionic-team/capacitor-file-transfer/compare/v2.0.1...v2.0.2) (2026-01-02)
+
+
+### Bug Fixes
+
+* **android:** Correctly returning headers for upload ([#46](https://github.com/ionic-team/capacitor-file-transfer/issues/46)) ([1242b3b](https://github.com/ionic-team/capacitor-file-transfer/commit/1242b3b1bb4c5342f7dcb8a69db04a2a994ca321))
+* **ios:** Send upload response code as string instead of number ([#49](https://github.com/ionic-team/capacitor-file-transfer/issues/49)) ([4c63c2a](https://github.com/ionic-team/capacitor-file-transfer/commit/4c63c2a58e992e15fae7d2b6b0726600042ef2b5))
+
+## [2.0.1](https://github.com/ionic-team/capacitor-file-transfer/compare/v2.0.0...v2.0.1) (2025-12-22)
+
+
+### Bug Fixes
+
+* **android:** correct upload response by removing gzip encoding ([#45](https://github.com/ionic-team/capacitor-file-transfer/issues/45)) ([80218c5](https://github.com/ionic-team/capacitor-file-transfer/commit/80218c56179c749034e6fad3ad65b1f3ae4af6ff))
+
 # [2.0.0](https://github.com/ionic-team/capacitor-file-transfer/compare/v1.0.6...v2.0.0) (2025-12-08)
 
 
